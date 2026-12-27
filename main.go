@@ -1,7 +1,8 @@
 // go-quote：随机名言输出（内置若干条，标准库实现）。
 // 用法：go run .            # 随机一条
-//      go run . -list       # 列出全部
-//      go run . -n 3        # 随机 3 条
+//
+//	go run . -list       # 列出全部
+//	go run . -n 3        # 随机 3 条
 package main
 
 import (
